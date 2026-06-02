@@ -1,0 +1,16 @@
+import os
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+DB_PATH = os.path.join(BASE_DIR, "power_system.db")
+
+FORECAST_TRAINING_DAYS = 90
+FORECAST_HORIZON_HOURS = 24
+INTERVALS_PER_HOUR = 4
+INTERVALS_PER_DAY = 96
+
+T_BASE_HEAT = 18.0
+T_BASE_COOL = 24.0
+
+MAPE_THRESHOLD = 5.0
+
+CONFIDENCE_LEVEL = 0.95
